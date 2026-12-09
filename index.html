@@ -188,8 +188,8 @@
 
   <h2 id="s3"><span class="no">三</span>设备权限说明</h2>
 
-  <p>本游戏 APK 的清单中声明了以下权限。它们由游戏引擎（Cocos Creator）作为运行时的默认能力一并声明，
-  <strong>本游戏不使用这些权限发起任何网络连接或数据上传</strong>，也<strong>不会向你弹出权限请求弹窗</strong>：</p>
+  <p>本游戏 APK 的清单中<strong>只声明了下列两项权限</strong>，且均为普通权限（安装即授予，
+  <strong>不会向你弹出权限请求弹窗</strong>）。本游戏<strong>不连接任何外部服务器、不上传任何数据</strong>：</p>
 
   <table>
     <thead>
@@ -198,15 +198,12 @@
     <tbody>
       <tr>
         <td><code>android.permission.INTERNET</code></td>
-        <td>引擎运行时的通用网络能力声明。本游戏为纯单机，全部资源随安装包一同下发，运行时不请求任何服务器。</td>
+        <td>仅用于在本机内部以回环地址（<code>127.0.0.1</code>）加载随安装包一同下发的游戏资源，
+        不向任何外部服务器发起请求，也不上传任何数据。</td>
       </tr>
       <tr>
         <td><code>android.permission.ACCESS_NETWORK_STATE</code></td>
-        <td>引擎用于查询网络状态的能力声明。</td>
-      </tr>
-      <tr>
-        <td><code>android.permission.ACCESS_WIFI_STATE</code></td>
-        <td>同上，用于查询 Wi-Fi 状态的能力声明。</td>
+        <td>游戏引擎（Cocos Creator）的通用运行时声明，用于查询网络状态；本游戏不使用该信息做任何处理。</td>
       </tr>
     </tbody>
   </table>
